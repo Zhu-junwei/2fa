@@ -422,7 +422,12 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+}
+
+.code-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
 }
 
 .totp-code {
@@ -489,7 +494,10 @@ button {
 }
 
 .timer-ring-wrap {
-  position: relative;
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 12px);
+  transform: translateY(-50%);
   display: flex;
   align-items: center;
   justify-content: center;
